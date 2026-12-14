@@ -74,4 +74,5 @@ daa86fa821c9   7e8ff0a32da3   "/docker-entrypoint.…"   17 minutes ago   Up 17 
 ### 2. Access Nginx in the Browser
 Open **`http://localhost:8082`** in your web browser to confirm the Nginx welcome page loads properly:
 
-![Nginx Browser Verification](./screenshots/nginx-browser.png)
+<img width="1912" height="957" alt="Screenshot 2026-12-14 145800" src="https://github.com/user-attachments/assets/7a764790-fa16-491d-ae35-e804aa8226bf" />
+
