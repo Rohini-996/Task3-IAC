@@ -86,6 +86,10 @@ CONTAINER ID   IMAGE          COMMAND                  CREATED          STATUS  
 daa86fa821c9   7e8ff0a32da3   "/docker-entrypoint.…"   17 minutes ago   Up 17 minutes   0.0.0.0:8082->80/tcp   terraform-docker-container
 ```
 
+<img width="1687" height="72" alt="Screenshot 2026-12-14 151514" src="https://github.com/user-attachments/assets/ba8a4bf8-800c-4718-a493-40a318f7e9b7" />
+<img width="1912" height="957" alt="Screenshot 2026-12-14 145800" src="https://github.com/user-attachments/assets/a36595e8-ad7d-42c6-8081-50c53f202217" />
+
+
 ![Docker PS Verification](./screenshots/docker-ps.png)
 
 ### 2. Access Nginx in the Browser
